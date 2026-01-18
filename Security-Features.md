@@ -1,0 +1,4 @@
+- **Failed Attempt Tracking**: Players are locked out after too many wrong PIN attempts (configurable via `MaxFailedAttempts`)
+- **Configurable Cooldown**: Prevents brute-force PIN guessing with customizable lockout duration (via `LockoutDurationSeconds`)
+- **Owner Protection**: Only owners can change or remove their locks
+- **Admin Logging**: Admins are notified when they bypass security
