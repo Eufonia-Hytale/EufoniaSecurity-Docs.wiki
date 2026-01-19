@@ -20,6 +20,7 @@ mods/Eufonia_EufoniaSecurity/config.json
 | `ShowPrefillUiOnCachedAccess` | Boolean | `false` | When enabled, shows the PIN entry UI with the cached PIN prefilled instead of auto-unlocking. The player can press Enter to confirm access |
 | `MaxFailedAttempts` | Integer | `3` | Maximum number of failed PIN attempts before a player is locked out from a container |
 | `LockoutDurationSeconds` | Integer | `300` | How long (in seconds) a player is locked out after exceeding the maximum failed attempts |
+| `ProtectSupportBlockEnabled` | Boolean | `true` | When enabled, prevents breaking blocks directly below locked containers. When disabled, players can break support blocks under locked containers |
 
 ### Example Config
 
@@ -32,7 +33,8 @@ mods/Eufonia_EufoniaSecurity/config.json
   "PinCacheDurationSeconds": 300,
   "ShowPrefillUiOnCachedAccess": false,
   "MaxFailedAttempts": 3,
-  "LockoutDurationSeconds": 300
+  "LockoutDurationSeconds": 300,
+  "ProtectSupportBlockEnabled": true
 }
 ```
 
