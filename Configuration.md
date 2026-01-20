@@ -21,6 +21,7 @@ mods/Eufonia_EufoniaSecurity/config.json
 | `MaxFailedAttempts` | Integer | `3` | Maximum number of failed PIN attempts before a player is locked out from a container |
 | `LockoutDurationSeconds` | Integer | `300` | How long (in seconds) a player is locked out after exceeding the maximum failed attempts |
 | `ProtectSupportBlockEnabled` | Boolean | `true` | When enabled, prevents breaking blocks directly below locked containers. When disabled, players can break support blocks under locked containers |
+| `ShowBypassMessages` | Boolean | `true` | When enabled, players see chat messages when they bypass locks as owner, authorized player, operator, or admin. Set to `false` to disable these messages |
 
 ### Example Config
 
@@ -34,7 +35,8 @@ mods/Eufonia_EufoniaSecurity/config.json
   "ShowPrefillUiOnCachedAccess": false,
   "MaxFailedAttempts": 3,
   "LockoutDurationSeconds": 300,
-  "ProtectSupportBlockEnabled": true
+  "ProtectSupportBlockEnabled": true,
+  "ShowBypassMessages": true
 }
 ```
 
